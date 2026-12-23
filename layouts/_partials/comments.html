@@ -6,19 +6,7 @@
       "lang" "en" "loading" "lazy"
     }}
     <section class="comments">
-      <div class="giscus"></div>
-      <script>
-        (() => {
-          const loader = document.createElement("script");
-          loader.src = "https://giscus.app/client.js";
-          loader.crossOrigin = "anonymous";
-          loader.async = true;
-          Object.assign(loader.dataset, {{ $config }}, {
-            theme: document.documentElement.dataset.theme || "preferred_color_scheme",
-          });
-          document.querySelector(".giscus").after(loader);
-        })();
-      </script>
+      <div class="giscus" data-config="{{ $config | jsonify }}"></div>
     </section>
   {{ end }}
 {{ end }}

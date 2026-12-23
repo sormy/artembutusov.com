@@ -1,8 +1,10 @@
 const THEMES = ["system", "light", "dark"];
 const ICONS = { system: "◐", light: "☀", dark: "☾" };
 const STORAGE_KEY = "theme";
+const GISCUS_ORIGIN = "https://giscus.app";
 const root = document.documentElement;
 const button = document.getElementById("theme");
+const prefersDark = matchMedia("(prefers-color-scheme: dark)");
 
 const current = () => root.dataset.theme || "system";
 
@@ -13,13 +15,29 @@ function remember(theme) {
   } catch {}
 }
 
+function giscusTheme(theme) {
+  const scheme =
+    theme === "system" ? (prefersDark.matches ? "dark" : "light") : theme;
+  return new URL(`/giscus/${scheme}.css`, location.href).href;
+}
+
 function tellGiscus(theme) {
   const frame = document.querySelector("iframe.giscus-frame");
-  const giscusTheme = theme === "system" ? "preferred_color_scheme" : theme;
   frame?.contentWindow.postMessage(
-    { giscus: { setConfig: { theme: giscusTheme } } },
-    "https://giscus.app",
+    { giscus: { setConfig: { theme: giscusTheme(theme) } } },
+    GISCUS_ORIGIN,
   );
+}
+
+function loadGiscus(box) {
+  const loader = document.createElement("script");
+  loader.src = `${GISCUS_ORIGIN}/client.js`;
+  loader.crossOrigin = "anonymous";
+  loader.async = true;
+  Object.assign(loader.dataset, JSON.parse(box.dataset.config), {
+    theme: giscusTheme(current()),
+  });
+  box.after(loader);
 }
 
 function show(theme) {
@@ -38,4 +56,10 @@ function apply(theme) {
 button.addEventListener("click", () =>
   apply(THEMES[(THEMES.indexOf(current()) + 1) % THEMES.length]),
 );
+prefersDark.addEventListener(
+  "change",
+  () => current() === "system" && tellGiscus("system"),
+);
 show(current());
+const giscusBox = document.querySelector(".giscus");
+if (giscusBox) loadGiscus(giscusBox);
