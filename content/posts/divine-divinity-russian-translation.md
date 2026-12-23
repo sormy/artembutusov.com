@@ -3,6 +3,12 @@ title: "Divine Divinity in Russian: the translation and its tools"
 description: "The fan Russian translation of Divine Divinity by Sormy and Toffee, with the modding tools, fonts, official patches and cutscenes."
 date: "2004-12-15T12:00:00Z"
 lastmod: "2007-02-04T12:00:00Z"
+aliases:
+  - "/sormy.nm.ru/dd-rus.htm"
+  - "/sormy.nm.ru/dd-soft.htm"
+  - "/sormy.nm.ru/dd-lk.htm"
+  - "/sormy.nm.ru/dd-articles.htm"
+  - "/sormy.nm.ru/dd-video.htm"
 ---
 
 Between 2003 and 2006, Toffee (Tatyana Bychkova) and I translated Larian Studios' Divine Divinity
@@ -11,12 +17,12 @@ archives; Toffee translated the in-game text. This post collects everything my o
 sormy.nm.ru, published about the game, starting with «Русский перевод Divine Divinity от Sormy &
 Toffee».
 
-![The original Divine Divinity box](/sormy.nm.ru/images/Divine_Divinity_-_Front.jpg)
+![The original Divine Divinity box](https://files.artembutusov.com/sormy.nm.ru/images/Divine_Divinity_-_Front.jpg)
 
 ## The translation
 
 The last release is 1.4.1.3 (Release Candidate 5), from January 19, 2006:
-[sormy_and_toffee_dd_rus.rar](/sormy.nm.ru/files/sormy_and_toffee_dd_rus.rar).
+[sormy_and_toffee_dd_rus.rar](https://files.artembutusov.com/sormy.nm.ru/files/sormy_and_toffee_dd_rus.rar).
 
 - Installs over the English, German and the pirated "Russian" (really English) editions.
 - Supports game versions 1.29 and 1.34. The German edition must be patched to 1.29 first.
@@ -43,7 +49,7 @@ Parts of V. Klubov's earlier fix for the pirated edition went into the translati
 | 1.4.1.3 RC5      | 2006-01-19 |                                                                          |
 
 The backstory, a short fantasy story shipped with the game, is also a PDF of its own:
-[divine_ru_story.rar](/sormy.nm.ru/files/divine_ru_story.rar). Its second edition, from August
+[divine_ru_story.rar](https://files.artembutusov.com/sormy.nm.ru/files/divine_ru_story.rar). Its second edition, from August
 2005, was polished into literary Russian by N.Sharp.
 
 ## Official patches
@@ -64,13 +70,13 @@ written in Delphi 7.
 
 | Tool                                  | Version | Date       | Download                                                                              |
 | ------------------------------------- | ------- | ---------- | ------------------------------------------------------------------------------------- |
-| Text compiler, `text.cmp`             | 2.0     | 2004-08-28 | [program](/sormy.nm.ru/files/ddbdtc.rar), [source](/sormy.nm.ru/files/ddbdtc_src.rar) |
-| Dialog compiler, `dialogtxt.dat`      | 1.2     | 2005-01-19 | [program](/sormy.nm.ru/files/ddbddc.rar), [source](/sormy.nm.ru/files/ddbddc_src.rar) |
-| Font editor, ML `*.fnt`               | 1.2     | 2005-01-19 | [program](/sormy.nm.ru/files/ddbdfe.rar), [source](/sormy.nm.ru/files/ddbdfe_src.rar) |
-| Translation tool, `mono.cmp` and more | 5.5     | 2005-01-19 | [program](/sormy.nm.ru/files/ddtt.rar), [source](/sormy.nm.ru/files/ddtt_src.rar)     |
-| Archiver, `*.cmp`                     | 1.0     | 2005-08    | [program](/sormy.nm.ru/files/ddcmpa.rar)                                              |
-| Music extractor                       | 3.0     | 2005-08-30 | [program](/sormy.nm.ru/files/ddme.rar)                                                |
-| Raster fonts, Russian and English     | 1.0.2   | 2005-01-19 | [fonts](/sormy.nm.ru/files/ddrf.rar)                                                  |
+| Text compiler, `text.cmp`             | 2.0     | 2004-08-28 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddbdtc.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddbdtc_src.rar) |
+| Dialog compiler, `dialogtxt.dat`      | 1.2     | 2005-01-19 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddbddc.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddbddc_src.rar) |
+| Font editor, ML `*.fnt`               | 1.2     | 2005-01-19 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddbdfe.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddbdfe_src.rar) |
+| Translation tool, `mono.cmp` and more | 5.5     | 2005-01-19 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddtt.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddtt_src.rar)     |
+| Archiver, `*.cmp`                     | 1.0     | 2005-08    | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddcmpa.rar)                                              |
+| Music extractor                       | 3.0     | 2005-08-30 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddme.rar)                                                |
+| Raster fonts, Russian and English     | 1.0.2   | 2005-01-19 | [fonts](https://files.artembutusov.com/sormy.nm.ru/files/ddrf.rar)                                                  |
 
 - The translation tool also covers `itemgen.cmp` and `treasure.cmp`.
 - The archiver unpacks and rebuilds `sound.cmp`, `voice.cmp`, `global.cmp` and the like; some
@@ -80,18 +86,18 @@ written in Delphi 7.
 
 Two TrueType fonts, used by both Divinity games:
 
-- [Lombardic Rus](/sormy.nm.ru/files/lombardic_rus.rar), the main menu font, with Cyrillic added
+- [Lombardic Rus](https://files.artembutusov.com/sormy.nm.ru/files/lombardic_rus.rar), the main menu font, with Cyrillic added
   to the original Lynn of Larian Studios sent me. Buka used it on the cover of Beyond Divinity.
-- [Calligrapher Rus](/sormy.nm.ru/files/calligrapher_rus.rar), the font of books, scrolls and the
+- [Calligrapher Rus](https://files.artembutusov.com/sormy.nm.ru/files/calligrapher_rus.rar), the font of books, scrolls and the
   diary, adapted for the games.
 
 ## Other people's tools
 
 | Tool                    | Author              | Download                                        |
 | ----------------------- | ------------------- | ----------------------------------------------- |
-| Save editor 0.1.0b      | iZakaroN, 2002      | [program](/sormy.nm.ru/files/DDSaveEditor.rar)  |
-| Items editor, 1.29 only | Igel, 2003          | [program](/sormy.nm.ru/files/DDItemsEditor.rar) |
-| Trainer, 1.29 only      | Team Deviance, 2002 | [program](/sormy.nm.ru/files/dd129trainer.rar)  |
+| Save editor 0.1.0b      | iZakaroN, 2002      | [program](https://files.artembutusov.com/sormy.nm.ru/files/DDSaveEditor.rar)  |
+| Items editor, 1.29 only | Igel, 2003          | [program](https://files.artembutusov.com/sormy.nm.ru/files/DDItemsEditor.rar) |
+| Trainer, 1.29 only      | Team Deviance, 2002 | [program](https://files.artembutusov.com/sormy.nm.ru/files/dd129trainer.rar)  |
 
 - The save editor works with 1.34 too. Add free points in it and spend them in the game; editing
   Strength, Dexterity and the other attributes directly breaks things.
@@ -104,9 +110,9 @@ Two TrueType fonts, used by both Divinity games:
 
 | Patch           | Author   | Date       | Kind              | Download                                          |
 | --------------- | -------- | ---------- | ----------------- | ------------------------------------------------- |
-| 1.29 loader     | unknown  | 2002-12-12 | loader            | [program](/sormy.nm.ru/files/dd129nocdLOADER.rar) |
-| 1.29 executable | gimpsRus | 2002-09-14 | patched `div.exe` | [program](/sormy.nm.ru/files/dd129nocdEXE.rar)    |
-| 1.34 patcher    | FBSA     | 2003       | patcher           | [program](/sormy.nm.ru/files/dd134nocdFIX.rar)    |
+| 1.29 loader     | unknown  | 2002-12-12 | loader            | [program](https://files.artembutusov.com/sormy.nm.ru/files/dd129nocdLOADER.rar) |
+| 1.29 executable | gimpsRus | 2002-09-14 | patched `div.exe` | [program](https://files.artembutusov.com/sormy.nm.ru/files/dd129nocdEXE.rar)    |
+| 1.34 patcher    | FBSA     | 2003       | patcher           | [program](https://files.artembutusov.com/sormy.nm.ru/files/dd134nocdFIX.rar)    |
 
 Each goes into `Divine Divinity\Run\`: start the game through `loader.exe`, replace `div.exe`, or
 run `Crack134.exe` once against an original 1.34 executable.
@@ -125,11 +131,11 @@ game: they replace the ones in `disc3\static` on the third disc, or in an image 
 
 | Video                                                                 | Original     | Contents                      |
 | --------------------------------------------------------------------- | ------------ | ----------------------------- |
-| [CDV logo](/sormy.nm.ru/ddavi/sormy.nm.ru_cdv.avi), 0.8 MB            | `cdv.bik`    | the German publisher          |
-| [Larian logo](/sormy.nm.ru/ddavi/sormy.nm.ru_larian.avi), 0.6 MB      | `larian.bik` | the developer                 |
-| [Intro](/sormy.nm.ru/ddavi/sormy.nm.ru_kz.avi), 3.5 MB                | `kz.bik`     | the opening                   |
-| [Council of Seven](/sormy.nm.ru/ddavi/sormy.nm.ru_scene1.avi), 4.4 MB | `scene1.bik` | the council revives a goddess |
-| [Ending](/sormy.nm.ru/ddavi/sormy.nm.ru_scene2.avi), 3.5 MB           | `scene2.bik` | the demon falls               |
+| [CDV logo](https://files.artembutusov.com/sormy.nm.ru/ddavi/sormy.nm.ru_cdv.avi), 0.8 MB            | `cdv.bik`    | the German publisher          |
+| [Larian logo](https://files.artembutusov.com/sormy.nm.ru/ddavi/sormy.nm.ru_larian.avi), 0.6 MB      | `larian.bik` | the developer                 |
+| [Intro](https://files.artembutusov.com/sormy.nm.ru/ddavi/sormy.nm.ru_kz.avi), 3.5 MB                | `kz.bik`     | the opening                   |
+| [Council of Seven](https://files.artembutusov.com/sormy.nm.ru/ddavi/sormy.nm.ru_scene1.avi), 4.4 MB | `scene1.bik` | the council revives a goddess |
+| [Ending](https://files.artembutusov.com/sormy.nm.ru/ddavi/sormy.nm.ru_scene2.avi), 3.5 MB           | `scene2.bik` | the demon falls               |
 
 The intro: three dark mages wake a sleeping child-god while a lone warrior fights orcs in the
 forest. The god, now a woman in chains, splits into three when a mage strikes her chains with a

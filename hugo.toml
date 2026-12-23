@@ -11,7 +11,8 @@ posts = "/:contentbasename/"
 home = ["html", "rss", "llms"]
 
 [outputFormats.rss]
-baseName = "feed"
+path = "feed"
+baseName = "index"
 [outputFormats.llms]
 mediaType = "text/plain"
 baseName = "llms"

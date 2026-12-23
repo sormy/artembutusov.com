@@ -3,6 +3,14 @@ title: "sormy.nm.ru: game translations, 2003–2007"
 description: "sormy.nm.ru, my 2003–2007 site of Russian game translations: Divine Divinity, StarCraft: Brood War and Beyond Divinity fixes, with its news and links."
 date: "2004-12-15T11:00:00Z"
 lastmod: "2007-02-04T12:00:00Z"
+aliases:
+  - "/sormy.nm.ru/"
+  - "/sormy.nm.ru/index.htm"
+  - "/sormy.nm.ru/news.htm"
+  - "/sormy.nm.ru/files.htm"
+  - "/sormy.nm.ru/links.htm"
+  - "/sormy.nm.ru/contacts.htm"
+  - "/sormy.nm.ru/all_pages.htm"
 ---
 
 sormy.nm.ru, «Sormy's Projects», was my site for game translations from 2003 to 2007, in Russian.
@@ -14,7 +22,7 @@ patches that made that edition look right and stop crashing. Its pages now live 
 - [Beyond Divinity: fixing the Russian edition](/beyond-divinity-russian-version-fix/)
 - [StarCraft: Brood War in Russian: the translation and its tools](/starcraft-brood-war-russian-translation/)
 
-Every download keeps its old address under `/sormy.nm.ru/files/`.
+Every download is kept at `files.artembutusov.com`, under its old path.
 
 ## News
 

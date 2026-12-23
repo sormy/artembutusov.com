@@ -6,7 +6,7 @@ borrow what's useful.
 
 ## How it works
 
-A static site: `hugo --minify` writes it to `public/`, and any static host can serve that folder.
+A static site: `hugo --minify` writes plain files, and GitHub Pages serves them.
 
 | Piece         | What does it                                                                        |
 | ------------- | ----------------------------------------------------------------------------------- |
@@ -14,7 +14,7 @@ A static site: `hugo --minify` writes it to `public/`, and any static host can s
 | Comments      | [giscus](https://giscus.app): each post's comments are a GitHub Discussion here     |
 | Bug reports   | "Report a problem" under a post opens a GitHub issue here, title and link filled in |
 | Big downloads | a separate file host at `files.artembutusov.com`, kept out of git                   |
-| Old addresses | `static/_redirects`, so links from the WordPress days still land on the right page  |
+| Old addresses | Hugo `aliases`, so links from the WordPress days still land on the right page       |
 
 No theme and no JavaScript framework: the layouts are in `layouts/`, the styles in one file,
 `assets/css/site.css`, and two small scripts in `assets/js/`.
@@ -57,8 +57,6 @@ hugo server                  # http://localhost:1313, reloads on save
 hugo --minify -d /tmp/site   # the production build, to check before pushing
 ```
 
-The preview ignores `static/_redirects`; only the host applies it.
-
 ### Settings in `hugo.toml`
 
 | Key                  | What                                                          |
@@ -70,15 +68,17 @@ The preview ignores `static/_redirects`; only the host applies it.
 
 ### Build
 
-`hugo --minify` with Hugo 0.173.0 or newer writes the site to `public/`. The host serving it must
-read `static/_redirects` (the common `_redirects` format) to keep old addresses working:
+`.github/workflows/pages.yml` runs `hugo --minify` with Hugo 0.173.0 on every push to `master`
+and publishes the result with GitHub Pages. Upgrading Hugo: bump `HUGO_VERSION` there.
 
-| Old address                             | Goes to                                           |
-| --------------------------------------- | ------------------------------------------------- |
-| `/feed/`                                | the feed                                          |
-| `/tag/*`, `/page/*`, `/uncategorized/*` | home                                              |
-| `/sormy.nm.ru/*.htm`                    | the post that took the page's content             |
-| `/sormy.nm.ru/{files,ddavi,images}/*`   | the same path on `https://files.artembutusov.com` |
+Old addresses are Hugo `aliases`, small pages that forward at once, so no host setting is needed:
+
+| Old address                                     | Alias in              | Goes to                  |
+| ----------------------------------------------- | --------------------- | ------------------------ |
+| `/tag/<name>/`, `/page/<n>/`, `/uncategorized/` | `content/_index.md`   | home                     |
+| `/sormy.nm.ru/*.htm`                            | each sormy.nm.ru post | the post that took it in |
+
+Posts link the old downloads straight at `https://files.artembutusov.com/sormy.nm.ru/...`.
 
 ### `backup/`, local only
 

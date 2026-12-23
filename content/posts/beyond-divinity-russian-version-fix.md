@@ -3,6 +3,12 @@ title: "Beyond Divinity: fixing the Russian edition"
 description: "Fixes for Buka's Russian edition of Beyond Divinity: why it crashes, font and crash patches, a NO CD image and the game's backstory."
 date: "2005-02-26T12:00:00Z"
 lastmod: "2006-01-19T12:00:00Z"
+aliases:
+  - "/sormy.nm.ru/bd-rus.htm"
+  - "/sormy.nm.ru/bd-soft.htm"
+  - "/sormy.nm.ru/bd-lk.htm"
+  - "/sormy.nm.ru/bd-font.htm"
+  - "/sormy.nm.ru/bd-articles.htm"
 ---
 
 Buka Entertainment published Beyond Divinity in Russia as «Оковы Судьбы». The release shipped with
@@ -18,8 +24,8 @@ memory, and the game eventually crashes.
 
 | Fix                     | Author | Date       | Download                                                                                                                              |
 | ----------------------- | ------ | ---------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Fonts and crash fix 1.5 | Sormy  | 2005-02-26 | [bdfix.rar](/sormy.nm.ru/files/bdfix.rar)                                                                                             |
-| Crash fix               | Proha  | 2005-01-16 | [proha_bdfix.rar](/sormy.nm.ru/files/proha_bdfix.rar)                                                                                 |
+| Fonts and crash fix 1.5 | Sormy  | 2005-02-26 | [bdfix.rar](https://files.artembutusov.com/sormy.nm.ru/files/bdfix.rar)                                                                                             |
+| Crash fix               | Proha  | 2005-01-16 | [proha_bdfix.rar](https://files.artembutusov.com/sormy.nm.ru/files/proha_bdfix.rar)                                                                                 |
 | Patch 1R                | Buka   | 2004-12    | [BD_Patch1R.zip](https://web.archive.org/web/20061012085811id_/http://www.buka.ru:80/sadm_files/BD_Patch1R.zip)                       |
 | Patch 1.47              | Larian | 2005-05-31 | [BeyondDivinityPatch1.47.zip](https://web.archive.org/web/20201108044045id_/http://buka.ru/sadm_files/BeyondDivinityPatch1.47.zip)    |
 | English patch 1.0.0.45  | Larian |            | [patch](https://web.archive.org/web/20040605082816id_/http://www.larian.com:80/riftrunner/support/BeyondDivinityEnglishPatch1.45.exe) |
@@ -50,7 +56,7 @@ Patch 1.47 fixes, among others:
 ## NO CD
 
 Buka's edition has no NO CD patch, so I made a disc image instead:
-[bd_2cd_playimg.rar](/sormy.nm.ru/files/bd_2cd_playimg.rar), 2004-11-09, in Media Descriptor
+[bd_2cd_playimg.rar](https://files.artembutusov.com/sormy.nm.ru/files/bd_2cd_playimg.rar), 2004-11-09, in Media Descriptor
 format. It is meant for owners of the licensed disc.
 
 Mount it with Alcohol 120% with RMPS emulation on, or Daemon Tools. The protection check fails while
@@ -99,9 +105,9 @@ Calligrapher fonts work on Beyond Divinity as well; they are in the
 
 Sites that closed link to their copy in the Internet Archive.
 
-- [«Дитя Хаоса»](/sormy.nm.ru/files/beyond_ru_story.rar) ("Child of Chaos"), the game's backstory
+- [«Дитя Хаоса»](https://files.artembutusov.com/sormy.nm.ru/files/beyond_ru_story.rar) ("Child of Chaos"), the game's backstory
   by Rhianna Pratchett, translated by Irina Izotova, late 2004.
-- [A full walkthrough](/sormy.nm.ru/files/bd_solution.rar), author unknown, late 2004.
+- [A full walkthrough](https://files.artembutusov.com/sormy.nm.ru/files/bd_solution.rar), author unknown, late 2004.
 - [Review](https://web.archive.org/web/20051231041501/http://www.csit.ws:80/doc/passing/57.php), Igromania: the skills and more.
 - [Preview](https://web.archive.org/web/20060118044602/http://beyond-divinity.by.ru:80/article6.html), Tatyana Bychkova (Toffee).
 
