@@ -1,0 +1,739 @@
+:root {
+  color-scheme: light;
+  --paper: #fbfafd;
+  --ink: #24202b;
+  --muted: #6a6375;
+  --accent: #7b3fa0;
+  --rule: #e7e3ee;
+  --code: #f2eff7;
+  --glow-mix: 14%;
+  --night: 0;
+  --serif: "Iowan Old Style", Charter, "Palatino Linotype", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+html {
+  background: var(--paper);
+}
+
+body {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  color: var(--ink);
+  font: 1.1875rem/1.62 var(--serif);
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Header and footer */
+
+header,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--sans);
+}
+
+header {
+  padding: 2rem 0 3rem;
+}
+
+footer {
+  margin-top: 5rem;
+  padding: 1.5rem 0 3rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+footer nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+footer a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: var(--accent);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--ink);
+  font-weight: 550;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.mark {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--paper);
+  font: italic 600 1rem/1 var(--serif);
+  letter-spacing: 0;
+}
+
+#theme {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+#theme:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Home */
+
+.intro {
+  max-width: 30rem;
+  margin: 0 0 3.5rem;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.intro::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  margin-top: 1.5rem;
+  border-top: 2px solid var(--accent);
+}
+
+.year + .year {
+  border-top: 1px solid var(--rule);
+}
+
+.year {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 1.25rem;
+  padding: 1.25rem 0 1rem;
+}
+
+.year h2 {
+  margin: 0;
+  color: var(--accent);
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-variant-numeric: oldstyle-nums;
+  line-height: 1.4;
+}
+
+.year ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.year ul + ul {
+  margin-top: 0.35rem;
+  padding-top: 0.35rem;
+  border-top: 1px dotted var(--rule);
+}
+
+.year li {
+  display: grid;
+  grid-template-columns: 3.75rem minmax(0, 1fr);
+  align-items: baseline;
+  margin: 0;
+  padding: 0.3rem 0;
+  line-height: 1.4;
+}
+
+.year time {
+  color: var(--muted);
+  font: 0.8125rem var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.year a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.year a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 36rem) {
+  body {
+    font-size: 1.125rem;
+  }
+
+  .intro {
+    font-size: 1.3rem;
+  }
+
+  .year {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}
+
+/* Post */
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 2rem 0 0.65rem;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 5vw, 2.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  font-size: 1.55rem;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+h4 {
+  color: var(--muted);
+  font: 600 0.8125rem var(--sans);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.meta {
+  margin-bottom: 2.5rem;
+  color: var(--muted);
+  font: 0.875rem var(--sans);
+}
+
+p {
+  margin: 0 0 1.15em;
+}
+
+ul,
+ol {
+  margin: 0.75rem 0 1.25rem;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin: 0.2rem 0;
+  padding-left: 0.1rem;
+}
+
+li > ul,
+li > ol {
+  margin: 0.25rem 0 0.5rem;
+}
+
+li::marker {
+  color: var(--accent);
+}
+
+ol > li::marker {
+  font: 600 0.875em var(--sans);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto;
+  border-radius: 4px;
+}
+
+code,
+pre,
+kbd {
+  font-family: var(--mono);
+}
+
+code {
+  font-size: 0.8125rem;
+}
+
+:not(pre) > code {
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  background: var(--code);
+}
+
+kbd {
+  padding: 0.08em 0.38em;
+  border: 1px solid var(--rule);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: var(--code);
+  font-size: 0.78em;
+  white-space: nowrap;
+}
+
+pre {
+  margin: 1.5rem 0;
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--code);
+  line-height: 1.55;
+}
+
+blockquote {
+  margin: 1.5rem 0;
+  padding: 0.1rem 0 0.1rem 1rem;
+  border-left: 2px solid var(--accent);
+  font-style: italic;
+}
+
+table {
+  display: block;
+  width: 100%;
+  margin: 1.5rem 0;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font: 0.875rem var(--sans);
+}
+
+th,
+td {
+  padding: 0.55rem 0.7rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  white-space: nowrap;
+}
+
+th {
+  border-bottom-color: var(--muted);
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* Only the last column wraps; the table scrolls sideways when narrow. */
+td:last-child {
+  white-space: normal;
+}
+
+hr {
+  width: 3rem;
+  margin: 2.5rem auto;
+  border: 0;
+  border-top: 2px solid var(--rule);
+}
+
+.footnotes {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.footnotes hr {
+  display: none;
+}
+
+.post-end {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3rem;
+  font: 0.875rem var(--sans);
+}
+
+.post-end a {
+  text-decoration: none;
+}
+
+.comments {
+  margin-top: 3rem;
+}
+
+/* Decorations */
+
+.glow,
+.grain,
+.sky,
+.progress {
+  position: fixed;
+  pointer-events: none;
+}
+
+.glow {
+  z-index: -2;
+  width: 60vmax;
+  height: 60vmax;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--glow, var(--accent)) var(--glow-mix), transparent),
+    transparent
+  );
+  animation: drift 40s ease-in-out infinite alternate;
+}
+
+.glow:first-of-type {
+  top: -25vmax;
+  right: -20vmax;
+}
+
+.glow + .glow {
+  bottom: -30vmax;
+  left: -25vmax;
+  animation-duration: 55s;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes drift {
+  to {
+    translate: 12vmax 10vmax;
+    scale: 1.2;
+  }
+}
+
+.grain {
+  z-index: -1;
+  inset: 0;
+  opacity: 0.06;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* A season's particles replace the stars, so one thing moves at a time. */
+[data-season] .sky {
+  display: none;
+}
+
+/* Night sky, shown by the dark theme: two star fields twinkling out of step, kept to the margins. */
+.sky {
+  z-index: -2;
+  inset: 0;
+  opacity: var(--night);
+  transition: opacity 0.6s ease;
+  mask-image: linear-gradient(
+    90deg,
+    #000,
+    transparent 32%,
+    transparent 68%,
+    #000
+  );
+}
+
+.sky::before,
+.sky::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  animation: twinkle 5s ease-in-out infinite alternate;
+}
+
+.sky::before {
+  background:
+    radial-gradient(1px 1px at 202px 333px, #fff, transparent),
+    radial-gradient(1px 1px at 274px 48px, #fff, transparent),
+    radial-gradient(1px 1px at 29px 259px, #d8e6ff, transparent),
+    radial-gradient(1px 1px at 44px 222px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 123px 46px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 30px 289px, #e9d8ff, transparent),
+    radial-gradient(1px 1px at 322px 321px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 295px 299px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 113px 23px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 148px 214px, #fff, transparent),
+    radial-gradient(1px 1px at 60px 292px, #d8e6ff, transparent),
+    radial-gradient(1px 1px at 417px 349px, #d8e6ff, transparent),
+    radial-gradient(1px 1px at 297px 292px, #fff, transparent),
+    radial-gradient(2px 2px at 190px 49px, #fff, transparent);
+  background-size: 419px 419px;
+}
+
+.sky::after {
+  background:
+    radial-gradient(1.5px 1.5px at 61px 210px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 437px 321px, #d8e6ff, transparent),
+    radial-gradient(1.5px 1.5px at 464px 370px, #d8e6ff, transparent),
+    radial-gradient(1px 1px at 184px 249px, #fff, transparent),
+    radial-gradient(1px 1px at 307px 537px, #d8e6ff, transparent),
+    radial-gradient(1.5px 1.5px at 459px 294px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 120px 524px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 350px 155px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 40px 79px, #e9d8ff, transparent),
+    radial-gradient(1.5px 1.5px at 321px 348px, #d8e6ff, transparent),
+    radial-gradient(2px 2px at 508px 467px, #fff, transparent),
+    radial-gradient(1px 1px at 276px 485px, #fff, transparent);
+  background-size: 557px 557px;
+  animation-duration: 7s;
+  animation-delay: -3s;
+}
+
+@keyframes twinkle {
+  from {
+    opacity: 0.4;
+  }
+}
+
+/* A shooting star crosses the upper right once every 14 seconds. */
+.sky i {
+  position: absolute;
+  top: 12%;
+  right: 8%;
+  width: 7rem;
+  height: 1px;
+  background: linear-gradient(90deg, #fff, transparent);
+  opacity: 0;
+  rotate: -25deg;
+  animation: shoot 14s ease-out infinite 4s;
+}
+
+@keyframes shoot {
+  0% {
+    opacity: 0;
+    translate: 0 0;
+  }
+  2% {
+    opacity: 0.9;
+  }
+  7%,
+  100% {
+    opacity: 0;
+    translate: -18rem 8rem;
+  }
+}
+
+.progress {
+  z-index: 1;
+  inset: 0 0 auto;
+  height: 3px;
+  background: var(--accent);
+  transform-origin: left;
+}
+
+@supports (animation-timeline: scroll()) {
+  .progress {
+    animation: read linear both;
+    animation-timeline: scroll(root);
+  }
+}
+
+@keyframes read {
+  from {
+    scale: 0 1;
+  }
+}
+
+.mark {
+  transition: rotate 0.4s ease;
+}
+
+.brand:hover .mark {
+  rotate: -12deg;
+}
+
+/* Seasons: set on <html> by season.js */
+
+.mark {
+  position: relative;
+}
+
+.mark::after {
+  position: absolute;
+  top: -0.55rem;
+  right: -0.5rem;
+  font: normal 1rem/1 var(--sans);
+}
+
+[data-season="newyear"] {
+  --glow: #d4a017;
+  --particle: #d4a017;
+}
+
+[data-season="newyear"] .mark::after {
+  content: "🥂";
+}
+
+[data-season="christmas"] {
+  --glow: #2f7d4f;
+  --particle: #789bb4;
+}
+
+[data-season="christmas"] .mark::after {
+  content: "🎄";
+}
+
+[data-season="winter"] {
+  --particle: #789bb4;
+}
+
+[data-season="valentine"] .mark::after {
+  content: "❤️";
+}
+
+[data-season="spring"] {
+  --glow: #e58fab;
+}
+
+[data-season="spring"] .mark::after {
+  content: "🌸";
+}
+
+/* A sakura petal: two rounded corners and a notch, tumbling as it falls. */
+.petals span {
+  width: 0.8em;
+  height: 0.55em;
+  border-radius: 100% 0 100% 0 / 100% 0 100% 0;
+  background: linear-gradient(135deg, #ffd6e2, #f19bb8);
+  opacity: 0.8;
+  animation-name: tumble;
+}
+
+@keyframes tumble {
+  50% {
+    transform: rotate3d(1, 0.4, 0.2, 180deg);
+  }
+  to {
+    translate: var(--sway) 110vh;
+    transform: rotate3d(1, 0.4, 0.2, 360deg) rotate(200deg);
+  }
+}
+
+[data-season="halloween"] {
+  --glow: #e07b22;
+}
+
+[data-season="halloween"] .mark::after {
+  content: "🎃";
+}
+
+.season {
+  position: fixed;
+  z-index: 2;
+  inset: 0;
+  overflow: hidden;
+  color: var(--particle, var(--accent));
+  pointer-events: none;
+}
+
+.season span {
+  position: absolute;
+  top: -2rem;
+  opacity: 0.6;
+  animation: fall linear infinite;
+}
+
+.season.fly span {
+  top: var(--y);
+  left: calc(50% - var(--dir) * 50% - var(--dir) * 3rem);
+  animation-name: fly, flap;
+  animation-timing-function: linear, ease-in-out;
+  animation-direction: normal, alternate;
+}
+
+@keyframes fly {
+  25% {
+    translate: calc(var(--dir) * 28vw) -4vh;
+  }
+  50% {
+    translate: calc(var(--dir) * 55vw) 3vh;
+  }
+  75% {
+    translate: calc(var(--dir) * 80vw) -5vh;
+  }
+  to {
+    translate: calc(var(--dir) * 112vw) 0;
+  }
+}
+
+@keyframes flap {
+  to {
+    scale: 1 0.55;
+  }
+}
+
+.season.rise span {
+  top: auto;
+  bottom: -2rem;
+  animation-name: rise;
+}
+
+@keyframes fall {
+  to {
+    translate: var(--sway) 110vh;
+    rotate: 360deg;
+  }
+}
+
+@keyframes rise {
+  to {
+    translate: var(--sway) -110vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glow,
+  .mark,
+  .sky::before,
+  .sky::after,
+  .sky i {
+    animation: none;
+    transition: none;
+  }
+}
+
+details {
+  margin: 1.5rem 0;
+}
+
+summary {
+  color: var(--accent);
+  font: 600 0.9375rem var(--sans);
+  cursor: pointer;
+}
+
+.thanks {
+  margin-top: 3rem;
+  color: var(--muted);
+  font: 0.875rem var(--sans);
+}

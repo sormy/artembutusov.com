@@ -1,0 +1,20 @@
+{{ define "main" }}
+  <h1 class="intro">{{ site.Params.description }}</h1>
+  {{ range (where site.RegularPages "Section" "posts").GroupByDate "2006" }}
+    <section class="year">
+      <h2>{{ .Key }}</h2>
+      <div>
+        {{ range .Pages.GroupByDate "January" }}
+          <ul>
+            {{ range .Pages }}
+              <li>
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
+                <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+              </li>
+            {{ end }}
+          </ul>
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+{{ end }}

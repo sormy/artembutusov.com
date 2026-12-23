@@ -1,0 +1,10 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+{{ with site.Params.donate }}
+If these notes helped, the author accepts support at {{ . }}
+{{ end }}
+## Posts
+{{ range (where site.RegularPages "Section" "posts") }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Date.Format "2006-01-02" }}
+{{- end }}

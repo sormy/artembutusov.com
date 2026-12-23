@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+    {{ partial "seo.html" . }}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ "feed/" | absURL }}" />
+    <script>
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme) document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    {{ $dark := printf "%s\n%s" (resources.Get "css/dark.css").Content (resources.Get "css/chroma-dark.css").Content }}
+    {{ $css := slice
+      (resources.Get "css/site.css").Content
+      (resources.Get "css/chroma-light.css").Content
+      (printf "@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) { %s } }" $dark)
+      (printf ":root[data-theme=dark] { %s }" $dark)
+    }}
+    {{ $style := resources.FromString "site.css" (delimit $css "\n") | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}" />
+  </head>
+  <body>
+    <div aria-hidden="true">
+      <div class="glow"></div>
+      <div class="glow"></div>
+      <div class="grain"></div>
+      <div class="sky"><i></i></div>
+      <div class="progress"></div>
+    </div>
+    <header>
+      <a class="brand" href="/"><span class="mark">ab</span>{{ site.Title }}</a>
+      <button id="theme" type="button" aria-label="Color theme"></button>
+    </header>
+    <main>{{ block "main" . }}{{ end }}</main>
+    <footer>
+      <span>© {{ now.Year }} {{ site.Title }}</span>
+      <nav><a href="/feed/">RSS</a><a href="{{ site.Params.github }}" rel="me">GitHub</a></nav>
+    </footer>
+    {{ range slice "js/theme.js" "js/season.js" }}
+      {{ $js := resources.Get . | minify | fingerprint }}
+      <script type="module" src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+    {{ end }}
+  </body>
+</html>

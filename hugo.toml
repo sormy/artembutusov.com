@@ -1,0 +1,37 @@
+baseURL = "https://www.artembutusov.com/"
+title = "Artem Butusov"
+locale = "en"
+enableRobotsTXT = true
+disableKinds = ["section", "taxonomy", "term"]
+
+[permalinks.page]
+posts = "/:contentbasename/"
+
+[outputs]
+home = ["html", "rss", "llms"]
+
+[outputFormats.rss]
+baseName = "feed"
+[outputFormats.llms]
+mediaType = "text/plain"
+baseName = "llms"
+isPlainText = true
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.highlight]
+noClasses = false
+
+[params]
+# A donation page, e.g. https://github.com/sponsors/sormy; empty hides the thank-you line.
+donate = ""
+github = "https://github.com/sormy"
+description = "Notes from a software engineer. Hope they’re useful to more than just me :-)"
+
+# New comments: GitHub Discussions through giscus; ids from https://giscus.app
+[params.giscus]
+repo = "sormy/artembutusov.com"
+repoId = "MDEwOlJlcG9zaXRvcnkxNTExODAwNTM="
+category = "Announcements"
+categoryId = "DIC_kwDOCQLTFc4DOJiU"

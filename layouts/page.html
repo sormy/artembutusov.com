@@ -1,0 +1,22 @@
+{{ define "main" }}
+  <article>
+    <h1>{{ .Title }}</h1>
+    <p class="meta">
+      Published <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+      {{ if gt (.Lastmod.Format "20060102") (.Date.Format "20060102") }}
+        · Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "January 2, 2006" }}</time>
+      {{ end }}
+      · {{ .ReadingTime }} min read
+    </p>
+    {{ .Content }}
+    {{ with site.Params.donate }}
+      <p class="thanks">Found this useful? You can <a href="{{ . }}">buy me a coffee</a>.</p>
+    {{ end }}
+    <nav class="post-end">
+      <a href="/">← All posts</a>
+      {{ $issue := querify "title" (printf "Post: %s" .Title) "body" (printf "%s\n\n" .Permalink) }}
+      <a href="{{ printf "https://github.com/%s/issues/new?%s" site.Params.giscus.repo $issue | safeURL }}">Report a problem</a>
+    </nav>
+  </article>
+  {{ partial "comments.html" . }}
+{{ end }}
