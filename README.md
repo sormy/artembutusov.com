@@ -79,14 +79,3 @@ Old addresses are Hugo `aliases`, small pages that forward at once, so no host s
 | `/sormy.nm.ru/*.htm`                            | each sormy.nm.ru post | the post that took it in |
 
 Posts link the old downloads straight at `https://files.artembutusov.com/sormy.nm.ru/...`.
-
-### `backup/`, local only
-
-Gitignored, and the only copy: keep it somewhere safe.
-
-| Path                | What                                                          |
-| ------------------- | ------------------------------------------------------------- |
-| `comments.md`       | the 154 WordPress comments, by post                           |
-| `drafts/`           | the two unpublished WordPress drafts                          |
-| `sormy.nm.ru/`      | the whole old site as it was, pages in cp1251                 |
-| `files/sormy.nm.ru` | exactly what `files.artembutusov.com` serves, to upload again |
