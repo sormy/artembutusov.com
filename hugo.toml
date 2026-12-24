@@ -27,7 +27,7 @@ noClasses = false
 
 [params]
 # A donation page, e.g. https://github.com/sponsors/sormy; empty hides the thank-you line.
-donate = ""
+donate = "https://github.com/sponsors/sormy"
 github = "https://github.com/sormy"
 description = "Notes from a software engineer. Hope they’re useful to more than just me :-)"
 
