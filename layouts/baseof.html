@@ -33,7 +33,17 @@
     </div>
     <header>
       <a class="brand" href="/"><span class="mark">ab</span>{{ site.Title }}</a>
-      <button id="theme" type="button" aria-label="Color theme"></button>
+      <nav>
+        {{ partial "tvbian.html" . }}
+        {{ with site.Params.donate }}
+          <a class="sponsor" href="{{ . }}" aria-label="Sponsor me" title="Sponsor me">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <path d="M12 20.5C5 15.5 2.5 12 2.5 8.5a5 5 0 0 1 9.5-2 5 5 0 0 1 9.5 2c0 3.5-2.5 7-9.5 12Z" />
+            </svg>
+          </a>
+        {{ end }}
+        <button id="theme" type="button" aria-label="Color theme"></button>
+      </nav>
     </header>
     <main>{{ block "main" . }}{{ end }}</main>
     <footer>

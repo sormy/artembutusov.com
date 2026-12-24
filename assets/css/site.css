@@ -70,8 +70,10 @@ footer {
   font-size: 0.875rem;
 }
 
+header nav,
 footer nav {
   display: flex;
+  align-items: center;
   gap: 1.25rem;
 }
 
@@ -106,7 +108,47 @@ footer a:hover {
   letter-spacing: 0;
 }
 
-#theme {
+.tvbian {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--rule));
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--accent) 10%, var(--paper));
+  color: var(--accent);
+  font-size: 1rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.tvbian:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 18%, var(--paper));
+}
+
+.tvbian svg {
+  width: 3.4rem;
+}
+
+.tvbian span:first-of-type {
+  color: var(--ink);
+  font: 700 1.125rem/1.2 var(--serif);
+}
+
+.tvbian small {
+  display: block;
+  color: var(--accent);
+  font: 0.6875rem/1.4 var(--mono);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+#theme,
+.sponsor {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
   width: 2.5rem;
   height: 2.5rem;
   border: 1px solid var(--rule);
@@ -118,9 +160,31 @@ footer a:hover {
   cursor: pointer;
 }
 
-#theme:hover {
+#theme:hover,
+.sponsor:hover {
   border-color: var(--accent);
   color: var(--accent);
+}
+
+.sponsor svg {
+  width: 1.15rem;
+}
+
+.sponsor:hover svg {
+  fill: currentColor;
+}
+
+@media (max-width: 36rem) {
+  header nav {
+    gap: 0.6rem;
+  }
+
+  .sponsor,
+  .tvbian svg,
+  .tvbian small,
+  .tvbian span:last-child {
+    display: none;
+  }
 }
 
 /* Home */
