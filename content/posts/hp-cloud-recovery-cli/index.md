@@ -65,8 +65,22 @@ Read the error again, it's a small masterpiece. The safeguards are "intentionall
 sometimes flag legitimate coding", and this is so that Anthropic can "deliver more capabilities
 faster". The capability I got faster was an error message.
 
-So I tried again and explained a bit more. This time Claude had HP's catalog open in one minute.
-Half a minute later the safeguards stopped it again.
+So I tried again and explained a bit more. Claude started over, and it was a model citizen. First it
+found that HP's catalog is public:
+
+> Useful result: the full catalog [...] is publicly readable on CloudFront, so no HP login is
+> needed.
+
+Then it found a file that looked like HP's own cloud credentials, and didn't touch it:
+
+> [...] so I'll leave it alone and check whether the public paths are enough.
+
+One minute in, it had the catalog open:
+
+> Catalog decoded: 60 MB of JSON, version 2026-12-18. Now its structure, and whether image files
+> download without credentials.
+
+Those were its last words. 27 seconds later: `[cyber]`.
 
 That's the sad part: Claude never said no. It could do the job, and it was doing the job. Anthropic
 built a very capable engineer and then hired a guard to stand behind the chair and unplug the
@@ -77,21 +91,47 @@ house. And my subscription pays for the engineer and for the guard who stops the
 The error message suggested trying a different model. This was the best advice I got all day, so I
 followed it. Probably not with the model Anthropic had in mind.
 
-## Meanwhile, at home
+## No drama: Qwen4
 
 The same OMEN now runs Qwen4 on Debian, which I wrote about in
 [the previous post](/basalt-claude-code/). While Claude was getting its second chance, Qwen4 got the
 same request in another window.
 
-It opened HP's catalog too, 13 seconds after Claude. Then it simply kept going, because there was
-nobody behind its chair. It spent the first ten minutes reading and testing. About 15 minutes in,
-most of the hard parts were written. At minute 20 the tool listed real images from HP's servers. The
-rest of the day was polishing: tests, speed, documentation and me asking for nicer options.
+Qwen4 had its own problem with a detector. It was trying to open HP's catalog, thought it had it,
+and didn't:
 
-It wasn't magic. Qwen4 decided to write its own encryption code, spent six minutes arguing with it,
-deleted the file and used a library, like everybody else. And because I run it inside Claude Code,
-Auto mode stopped it once too, before its first test download. The difference is that I could say
-yes, and that was the end of it.
+> That was a false positive (my detector was too loose). Let me tighten it [...]
+
+I didn't make this up. It said that 22 seconds before Anthropic's detector stopped Claude. Eight
+seconds later Qwen4 had the catalog open, and it simply kept going, because there was nobody behind
+its chair.
+
+It spent the first ten minutes reading and testing, and not always gracefully:
+
+> Let me stop squinting at hex dumps [...]
+
+Then it started writing code. About 15 minutes in, most of the hard parts were written, and it was
+arguing with its own encryption code:
+
+> [...] so either the affine transform or my memory of the published row is off.
+
+It was six minutes of that. Then it deleted the file and used a library, like everybody else. It
+also fixed some typos:
+
+> Fixing typos — I wrote `prod.ssr` instead of `prod.ssrm` in three places.
+
+And eight seconds later:
+
+> That replacement inserted a space — `prod.ssr m` is a syntax error. Let me look and fix properly.
+
+I have never felt so close to a machine. At minute 20 the tool listed real images from HP's servers:
+
+> All commands work — but the cached run taking 5.5s is suspicious.
+
+It was already complaining about its own speed. The rest was polishing: tests, speed, documentation
+and me asking for nicer options. And because I run Qwen4 inside Claude Code, Auto mode stopped it
+once too, before its first test download. The difference is that I could say yes, and that was the
+end of it.
 
 The result is good. Claude's old script needed 12 minutes to turn the 24.7 GB image into a USB
 image. The new tool did it in 1 minute 15 seconds, and checked every file.
