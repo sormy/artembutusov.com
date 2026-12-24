@@ -1,8 +1,14 @@
 # artembutusov.com
 
-My blog: notes from a software engineer, since 2015, plus the Russian game translations from my
-first site, sormy.nm.ru (2004–2007). This repo is the whole site. Feel free to look around and
-borrow what's useful.
+The source of [my blog](https://www.artembutusov.com): notes from a software engineer on Linux, home
+servers, web development and running AI at home. The oldest posts are Russian game translations from
+my first site, sormy.nm.ru (2004–2007).
+
+My main project these days is [TVBian](https://tvbian.com), Debian for cheap Android TV boxes; the
+card in the site's header leads there.
+
+This repo is the whole site. Feel free to look around and borrow what's useful. If something saved
+you an afternoon, you can [buy me a coffee](https://github.com/sponsors/sormy).
 
 ## How it works
 
@@ -63,7 +69,7 @@ hugo --minify -d /tmp/site   # the production build, to check before pushing
 | Key                  | What                                                          |
 | -------------------- | ------------------------------------------------------------- |
 | `params.description` | the home page intro, also its search snippet                  |
-| `params.donate`      | a donation link; set it and every post gets a coffee line     |
+| `params.donate`      | a donation link: the header's heart and a line under posts    |
 | `params.giscus`      | comment widget ids from giscus.app; its repo also gets issues |
 | `params.github`      | my profile, in the footer and the structured data             |
 
