@@ -42,10 +42,11 @@ I'm a new father. I don't have afternoons to spend on something that could have 
 
 ## Drama two: Anthropic
 
-A few months later I was looking at 100 GB on my laptop: everything I had kept from drama one,
-because I never wanted to go through it again. Do I really have to keep this forever? It's 2026, and
-I pay for Claude. So I asked, more or less: "Hey AI, write a better tool to download this crap, so I
-don't have to keep a 100 GB backup."
+A few months later Claude was complaining that there is not enough space on my laptop. I had heard
+that one before. I looked around and found 100 GB of drama one: I had kept everything, because I
+never wanted to go through it again. Do I really have to keep this forever? It's 2026, and I pay for
+Claude. So I asked, more or less: "Hey AI, write a better tool to download this crap, so I don't
+have to keep a 100 GB backup."
 
 Half of the job was already done, and by Claude itself: earlier it had written me a script that
 turns the recovery image into a bootable USB image. It was slow, but it worked, and no safeguard
