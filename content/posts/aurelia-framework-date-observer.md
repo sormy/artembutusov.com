@@ -1,8 +1,8 @@
 ---
 title: "Aurelia Framework Date Observer"
 description: "aurelia-date-observer: an Aurelia Framework plugin that efficiently tracks changes to Date objects, which Aurelia's built-in observers miss."
-date: "2016-04-20T02:26:45Z"
-lastmod: "2016-04-20T02:26:45Z"
+date: "2016-04-19T22:26:45-04:00"
+lastmod: "2016-04-19T22:26:45-04:00"
 ---
 
 Aurelia Framework has a lot of built in observers to efficiently track object changes and proceed with view update but some things are not implemented yet.

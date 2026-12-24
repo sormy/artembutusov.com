@@ -1,8 +1,8 @@
 ---
 title: "LibreELEC sendmail"
 description: "Set up msmtp as sendmail on LibreELEC so services like RAID monitoring can send email notifications through Gmail."
-date: "2017-06-02T04:46:39Z"
-lastmod: "2017-06-02T04:46:39Z"
+date: "2017-06-02T00:46:39-04:00"
+lastmod: "2017-06-02T00:46:39-04:00"
 ---
 
 ## Why?

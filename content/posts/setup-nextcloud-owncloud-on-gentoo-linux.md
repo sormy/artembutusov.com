@@ -1,8 +1,8 @@
 ---
 title: "Setup nextcloud/owncloud on Gentoo linux"
 description: "Set up Nextcloud or ownCloud on Gentoo Linux with MySQL or Percona Server, PHP and Apache."
-date: "2018-02-08T05:16:46Z"
-lastmod: "2018-05-06T20:24:11Z"
+date: "2018-02-08T00:16:46-05:00"
+lastmod: "2018-05-06T16:24:11-04:00"
 ---
 
 ## Configure Portage

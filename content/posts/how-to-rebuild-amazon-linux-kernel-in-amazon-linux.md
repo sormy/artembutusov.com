@@ -1,8 +1,8 @@
 ---
 title: "How to rebuild Amazon Linux kernel in Amazon Linux"
 description: "How to rebuild the Amazon Linux kernel with the options you need, from the source branch matching the running kernel."
-date: "2020-10-21T02:58:22Z"
-lastmod: "2020-10-21T03:19:50Z"
+date: "2020-10-20T22:58:22-04:00"
+lastmod: "2020-10-20T23:19:50-04:00"
 ---
 
 If default Amazon Linux kernel configuration doesn't have some options enabled in kernel then you can rebuild the kernel with options you need.

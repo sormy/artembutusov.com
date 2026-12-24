@@ -1,8 +1,8 @@
 ---
 title: "LibreELEC RAID support"
 description: "Add software RAID1 to LibreELEC with mdadm, built on macOS with Docker, with email alerts about the array's state."
-date: "2017-06-02T04:48:16Z"
-lastmod: "2018-08-16T03:27:42Z"
+date: "2017-06-02T00:48:16-04:00"
+lastmod: "2018-08-15T23:27:42-04:00"
 ---
 
 ## Why?

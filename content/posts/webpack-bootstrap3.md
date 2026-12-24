@@ -1,8 +1,8 @@
 ---
 title: "Webpack + Customizable Bootstrap 3.x (LESS)"
 description: "Set up a customizable Bootstrap 3 (LESS) build with Webpack: override variables and pick the components and JS modules you need."
-date: "2016-09-13T03:13:02Z"
-lastmod: "2016-09-19T00:08:09Z"
+date: "2016-09-12T23:13:02-04:00"
+lastmod: "2016-09-18T20:08:09-04:00"
 ---
 
 1. Install `npm --save install bootstrap`

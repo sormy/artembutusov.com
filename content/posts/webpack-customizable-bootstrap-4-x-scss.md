@@ -1,8 +1,8 @@
 ---
 title: "Webpack + Customizable Bootstrap 4.x (SCSS)"
 description: "Set up a customizable Bootstrap 4 (SCSS) build with Webpack: override variables and mixins and drop components you don't use."
-date: "2016-09-19T01:42:03Z"
-lastmod: "2017-11-15T02:20:58Z"
+date: "2016-09-18T21:42:03-04:00"
+lastmod: "2017-11-14T21:20:58-05:00"
 ---
 
 ## Install Bootstrap 4 ##

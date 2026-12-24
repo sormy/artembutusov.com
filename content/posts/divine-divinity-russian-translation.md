@@ -1,8 +1,8 @@
 ---
 title: "Divine Divinity in Russian: the translation and its tools"
 description: "The fan Russian translation of Divine Divinity by Sormy and Toffee, with the modding tools, fonts, official patches and cutscenes."
-date: "2004-12-15T12:00:00Z"
-lastmod: "2007-02-04T12:00:00Z"
+date: "2004-12-15T07:00:00-05:00"
+lastmod: "2007-02-04T07:00:00-05:00"
 aliases:
   - "/sormy.nm.ru/dd-rus.htm"
   - "/sormy.nm.ru/dd-soft.htm"

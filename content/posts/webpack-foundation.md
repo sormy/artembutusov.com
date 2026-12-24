@@ -1,8 +1,8 @@
 ---
 title: "Webpack + Customizable Foundation 6.x (Stylus)"
 description: "Set up a customizable Foundation 6 (Stylus) build with Webpack: override variables and mixins and pick the components you need."
-date: "2016-09-18T21:16:12Z"
-lastmod: "2016-09-19T00:09:16Z"
+date: "2016-09-18T17:16:12-04:00"
+lastmod: "2016-09-18T20:09:16-04:00"
 ---
 
 Foundation CSS Framework comes in two versions SCSS and Stylus.

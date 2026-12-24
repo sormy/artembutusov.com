@@ -1,8 +1,8 @@
 ---
 title: "Gentoo on ODROID C2"
 description: "Installing Gentoo Linux on an ODROID C2 (aarch64) eMMC, cross-compiled from macOS with Linux in VirtualBox; adaptable to other ODROIDs."
-date: "2020-12-20T06:13:30Z"
-lastmod: "2020-12-21T02:15:35Z"
+date: "2020-12-20T01:13:30-05:00"
+lastmod: "2020-12-20T21:15:35-05:00"
 ---
 
 ## About

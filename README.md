@@ -39,11 +39,12 @@ A post is `content/posts/<slug>.md`, served at `/<slug>/`. With images: a folder
 ---
 title: "Post title"
 description: "One sentence for Google and link previews, under 160 characters."
-date: "2026-12-22T12:00:00Z"
+date: "2026-12-22T12:00:00"
 ---
 ```
 
 - **Always write a `description`**; without one the first paragraph is used.
+- **Dates are Eastern time** (`timeZone` in `hugo.toml`), so they need no offset.
 - **An edit worth telling readers about**: add `lastmod:`, and the post shows "Updated".
 - **A date in the future** hides the post until that day.
 - **Never rename a post's file**: its name is its URL.

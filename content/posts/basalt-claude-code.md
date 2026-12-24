@@ -1,7 +1,8 @@
 ---
 title: "Running Qwen4 at home with Basalt and Claude Code"
 description: "My gaming PC got a job: Basalt serves the Qwen4 model from its RTX 5090 on Debian, and Claude Code on my Mac uses it over the home network."
-date: "2026-12-23T21:40:35Z"
+date: "2026-12-20T13:45:21-05:00"
+lastmod: "2026-12-23T16:40:35-05:00"
 ---
 
 I have a quiet, capable PC at home: an HP OMEN MAX 45L with an NVIDIA RTX 5090, an AMD Ryzen 9,

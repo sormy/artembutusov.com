@@ -1,8 +1,8 @@
 ---
 title: "Gentoo on AWS"
 description: "Step by step: build a minimal bootable Gentoo AMI for AWS EC2 (HVM, OpenRC, amd64) with the kernel modules EC2 needs."
-date: "2015-01-20T21:00:50Z"
-lastmod: "2020-10-18T22:40:46Z"
+date: "2015-01-20T16:00:50-05:00"
+lastmod: "2020-10-18T18:40:46-04:00"
 ---
 
 ## Introduction

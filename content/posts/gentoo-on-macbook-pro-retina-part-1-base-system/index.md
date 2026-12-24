@@ -1,8 +1,8 @@
 ---
 title: "Gentoo on MacBook Pro Retina Part 1: Base System"
 description: "Installing Gentoo Linux alongside macOS on a MacBook Pro Retina 13\" (Early 2013): partitions, kernel, console and Russian/English support."
-date: "2016-01-16T05:31:22Z"
-lastmod: "2016-05-12T00:41:41Z"
+date: "2016-01-16T00:31:22-05:00"
+lastmod: "2016-05-11T20:41:41-04:00"
 ---
 
 Introduction

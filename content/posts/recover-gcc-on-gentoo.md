@@ -1,8 +1,8 @@
 ---
 title: "Recover GCC on Gentoo"
 description: "Recover a Gentoo system with a broken GCC by installing the binary GCC from a stage3 tarball; works for binutils and glibc too."
-date: "2017-12-25T22:30:02Z"
-lastmod: "2017-12-25T22:30:02Z"
+date: "2017-12-25T17:30:02-05:00"
+lastmod: "2017-12-25T17:30:02-05:00"
 ---
 
 ## Why?

@@ -1,8 +1,8 @@
 ---
 title: "LibreELEC as Time Machine backup network device"
 description: "Turn a LibreELEC box with a large disk into a Time Machine backup target for Macs with netatalk 3 from entware."
-date: "2017-06-02T05:19:06Z"
-lastmod: "2020-02-12T05:03:03Z"
+date: "2017-06-02T01:19:06-04:00"
+lastmod: "2020-02-12T00:03:03-05:00"
 ---
 
 ## Why?

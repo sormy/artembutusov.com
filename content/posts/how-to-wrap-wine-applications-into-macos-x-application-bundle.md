@@ -1,8 +1,8 @@
 ---
 title: "How to wrap WINE applications into macOS application bundle"
 description: "Package a Windows application with WINE and its own prefix into a double-clickable macOS application bundle, with an icon."
-date: "2018-03-11T07:04:45Z"
-lastmod: "2019-10-22T00:15:30Z"
+date: "2018-03-11T03:04:45-04:00"
+lastmod: "2019-10-21T20:15:30-04:00"
 ---
 
 ## Why?

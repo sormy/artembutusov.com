@@ -1,8 +1,8 @@
 ---
 title: "Gentoo Cloud Single Server Tricks"
 description: "Keeping a small standalone Gentoo server on AWS self-maintaining: mail alerts, log reports, monit, time sync and backups without central monitoring."
-date: "2016-01-18T06:38:16Z"
-lastmod: "2019-10-08T00:09:47Z"
+date: "2016-01-18T01:38:16-05:00"
+lastmod: "2019-10-07T20:09:47-04:00"
 ---
 
 Intro

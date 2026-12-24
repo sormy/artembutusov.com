@@ -1,8 +1,8 @@
 ---
 title: "Time Machine backup disk migration to network drive"
 description: "Move Time Machine backups with their full history from a local disk to a network share, which Apple offers no wizard for."
-date: "2020-02-18T05:29:33Z"
-lastmod: "2021-03-16T02:04:35Z"
+date: "2020-02-18T00:29:33-05:00"
+lastmod: "2021-03-15T22:04:35-04:00"
 ---
 
 ## Apple knows better

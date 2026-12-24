@@ -1,8 +1,8 @@
 ---
 title: "Check CPU/Volume credits on AWS T micro/nano/small instances"
 description: "How to check CPU and EBS volume credit balance on AWS T2, T3 and T4g instances before compiling heavy packages on Gentoo."
-date: "2018-01-03T02:19:44Z"
-lastmod: "2021-01-04T14:48:16Z"
+date: "2018-01-02T21:19:44-05:00"
+lastmod: "2021-01-04T09:48:16-05:00"
 ---
 
 ## T instances and Gentoo

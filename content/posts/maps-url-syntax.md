@@ -1,8 +1,8 @@
 ---
 title: "maps URL syntax"
 description: "URL schemes to open a location or route in Google Maps, Apple Maps, Bing Maps, Yandex Maps and geo: links, with examples."
-date: "2017-05-03T04:04:17Z"
-lastmod: "2017-05-03T18:32:05Z"
+date: "2017-05-03T00:04:17-04:00"
+lastmod: "2017-05-03T14:32:05-04:00"
 ---
 
 <h2>List of map services</h2>

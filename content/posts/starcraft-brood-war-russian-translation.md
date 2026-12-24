@@ -1,8 +1,8 @@
 ---
 title: "StarCraft: Brood War in Russian: the translation and its tools"
 description: "The fan Russian translation of StarCraft: Brood War by Sormy, with the modding tools to edit its menus, strings, fonts and maps."
-date: "2005-08-26T12:00:00Z"
-lastmod: "2007-02-04T12:00:00Z"
+date: "2005-08-26T08:00:00-04:00"
+lastmod: "2007-02-04T07:00:00-05:00"
 aliases:
   - "/sormy.nm.ru/sc-rus.htm"
   - "/sormy.nm.ru/sc-lk.htm"

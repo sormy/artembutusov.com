@@ -1,8 +1,8 @@
 ---
 title: "Setup Earth 2150 game on macOS thru WINE"
 description: "Running the GOG edition of Earth 2150 and its sequels on macOS through WINE: installation and fixes."
-date: "2018-02-11T03:04:20Z"
-lastmod: "2018-02-18T03:35:15Z"
+date: "2018-02-10T22:04:20-05:00"
+lastmod: "2018-02-17T22:35:15-05:00"
 ---
 
 ## About Game

@@ -1,8 +1,8 @@
 ---
 title: "Gentoo On MacBook Pro Retina Part 2: Gnome 3"
 description: "Getting Gnome 3 running on Gentoo on a MacBook Pro Retina: Portage settings for video and input, with notes on what still needs work."
-date: "2016-05-11T02:59:39Z"
-lastmod: "2016-05-12T00:42:58Z"
+date: "2016-05-10T22:59:39-04:00"
+lastmod: "2016-05-11T20:42:58-04:00"
 ---
 
 ## TODO ##

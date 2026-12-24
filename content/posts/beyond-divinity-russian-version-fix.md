@@ -1,8 +1,8 @@
 ---
 title: "Beyond Divinity: fixing the Russian edition"
 description: "Fixes for Buka's Russian edition of Beyond Divinity: why it crashes, font and crash patches, a NO CD image and the game's backstory."
-date: "2005-02-26T12:00:00Z"
-lastmod: "2006-01-19T12:00:00Z"
+date: "2005-02-26T07:00:00-05:00"
+lastmod: "2006-01-19T07:00:00-05:00"
 aliases:
   - "/sormy.nm.ru/bd-rus.htm"
   - "/sormy.nm.ru/bd-soft.htm"

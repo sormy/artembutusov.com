@@ -1,8 +1,8 @@
 ---
 title: "Modify Linux Kernel Font"
 description: "Build a larger 16x32 console font into the Linux kernel so the boot console is readable on a 2560x1600 MacBook Pro Retina screen."
-date: "2016-01-11T19:33:58Z"
-lastmod: "2016-01-14T05:29:30Z"
+date: "2016-01-11T14:33:58-05:00"
+lastmod: "2016-01-14T00:29:30-05:00"
 ---
 
 Reasons

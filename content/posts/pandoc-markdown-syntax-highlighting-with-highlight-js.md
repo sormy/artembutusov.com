@@ -1,8 +1,8 @@
 ---
 title: "pandoc markdown syntax highlighting with highlight.js"
 description: "Style pandoc's HTML output with Bootstrap and add syntax highlighting with highlight.js from a snippet at the top of the Markdown file."
-date: "2015-03-06T03:01:35Z"
-lastmod: "2015-03-06T03:07:07Z"
+date: "2015-03-05T22:01:35-05:00"
+lastmod: "2015-03-05T22:07:07-05:00"
 ---
 
 Pandoc is very useful to generate html from markdown.

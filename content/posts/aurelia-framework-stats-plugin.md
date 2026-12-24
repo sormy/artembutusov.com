@@ -1,8 +1,8 @@
 ---
 title: "Aurelia Framework Stats Plugin"
 description: "aurelia-stats: an Aurelia Framework plugin for debugging binding issues and missing @computedFrom annotations."
-date: "2016-04-20T02:18:21Z"
-lastmod: "2016-04-20T02:20:35Z"
+date: "2016-04-19T22:18:21-04:00"
+lastmod: "2016-04-19T22:20:35-04:00"
 ---
 
 I would like to announce Aurelia Framework statistics plugin.

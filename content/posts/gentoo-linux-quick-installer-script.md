@@ -1,8 +1,8 @@
 ---
 title: "Gentoo Linux quick installer script"
 description: "A script that installs a minimal Gentoo Linux in a VirtualBox guest in minutes, for when you need a Gentoo environment right now."
-date: "2018-08-11T01:32:09Z"
-lastmod: "2020-10-18T21:57:50Z"
+date: "2018-08-10T21:32:09-04:00"
+lastmod: "2020-10-18T17:57:50-04:00"
 ---
 
 ## Before you read

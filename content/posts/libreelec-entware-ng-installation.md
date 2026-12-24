@@ -1,8 +1,8 @@
 ---
 title: "LibreELEC entware installation (opkg / optware)"
 description: "Install entware (opkg, the optware successor) on LibreELEC to add packages like Midnight Commander without rebuilding the system."
-date: "2017-05-28T03:08:52Z"
-lastmod: "2018-07-03T02:08:00Z"
+date: "2017-05-27T23:08:52-04:00"
+lastmod: "2018-07-02T22:08:00-04:00"
 ---
 
 ## Why?

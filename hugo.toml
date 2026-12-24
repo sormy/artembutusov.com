@@ -1,6 +1,7 @@
 baseURL = "https://www.artembutusov.com/"
 title = "Artem Butusov"
 locale = "en"
+timeZone = "America/New_York"
 enableRobotsTXT = true
 disableKinds = ["section", "taxonomy", "term"]
 

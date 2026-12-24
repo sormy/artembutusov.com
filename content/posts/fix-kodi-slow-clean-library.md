@@ -1,8 +1,8 @@
 ---
 title: "Fix kodi slow clean library"
 description: "Kodi freezes cleaning a library whose NFS or SMB shares are gone. Rewrite the paths in its SQLite database so the cleanup runs fast."
-date: "2018-03-25T00:15:50Z"
-lastmod: "2018-03-25T00:15:50Z"
+date: "2018-03-24T20:15:50-04:00"
+lastmod: "2018-03-24T20:15:50-04:00"
 ---
 
 Kodi is trying to check each file even if it is located on network nfs/smb share and is no more available. Network connect with timeout is very slow, so attempt to clean kodi audio/video library with dead nfs/smb resources thru UI will cause application freeze.

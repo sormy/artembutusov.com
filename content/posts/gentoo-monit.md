@@ -1,8 +1,8 @@
 ---
 title: "Gentoo Monit"
 description: "Installing and configuring monit on Gentoo to watch services, disks and SSL certificates, with email alerts through Gmail."
-date: "2016-01-18T07:00:24Z"
-lastmod: "2016-01-18T07:02:48Z"
+date: "2016-01-18T02:00:24-05:00"
+lastmod: "2016-01-18T02:02:48-05:00"
 ---
 
 Installation

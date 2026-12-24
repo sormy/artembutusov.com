@@ -1,8 +1,8 @@
 ---
 title: "Webpack + Customizable Semantic UI 2.x (LESS)"
 description: "Set up a customizable Semantic UI 2 (LESS) build with Webpack without copying its source: choose components and override theme styles."
-date: "2016-09-13T03:06:29Z"
-lastmod: "2017-02-02T02:32:32Z"
+date: "2016-09-12T23:06:29-04:00"
+lastmod: "2017-02-01T21:32:32-05:00"
 ---
 
 The goal: Get configurable Semantic UI without requirement to copy/paste all Semantic UI source code, ideally a way to enable/disable any components and override theme styles.

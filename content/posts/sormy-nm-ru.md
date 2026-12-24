@@ -1,8 +1,8 @@
 ---
 title: "sormy.nm.ru: game translations, 2003–2007"
 description: "sormy.nm.ru, my 2003–2007 site of Russian game translations: Divine Divinity, StarCraft: Brood War and Beyond Divinity fixes, with its news and links."
-date: "2004-12-15T11:00:00Z"
-lastmod: "2007-02-04T12:00:00Z"
+date: "2004-12-15T06:00:00-05:00"
+lastmod: "2007-02-04T07:00:00-05:00"
 aliases:
   - "/sormy.nm.ru/"
   - "/sormy.nm.ru/index.htm"

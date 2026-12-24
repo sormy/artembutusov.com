@@ -1,7 +1,7 @@
 ---
 title: "HP hid my recovery image, and Anthropic stopped Claude from getting it"
 description: "Two dramas about one file: HP makes you install Windows to recover Windows, and Anthropic's safeguards stop Claude from helping. Qwen4 at home did it."
-date: "2026-12-24T00:25:00Z"
+date: "2026-12-23T19:25:00-05:00"
 ---
 
 A classic failure to pick the right disk during a Debian install killed Windows on my PC, to the
