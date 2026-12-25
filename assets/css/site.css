@@ -406,6 +406,10 @@ blockquote {
   font-style: italic;
 }
 
+blockquote > :last-child {
+  margin-bottom: 0;
+}
+
 table {
   display: block;
   width: 100%;
