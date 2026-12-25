@@ -2,7 +2,7 @@
 title: "Divine Divinity in Russian: the translation and its tools"
 description: "The fan Russian translation of Divine Divinity by Sormy and Toffee, with the modding tools, fonts, official patches and cutscenes."
 date: "2004-12-15T07:00:00-05:00"
-lastmod: "2007-02-04T07:00:00-05:00"
+lastmod: "2026-12-24T23:38:17-05:00"
 aliases:
   - "/sormy.nm.ru/dd-rus.htm"
   - "/sormy.nm.ru/dd-soft.htm"
@@ -65,24 +65,31 @@ Larian no longer hosts these; the links fetch copies saved by the Internet Archi
 ## Modding tools
 
 Everything needed to translate Divine Divinity into any language; nobody ever voiced it in Russian,
-though the tools cover that too. Most also work with Beyond Divinity. All are Windows programs
-written in Delphi 7.
+though the tools cover that too. Most also work with Beyond Divinity. The originals are Windows
+programs written in Delphi 7.
 
-| Tool                                  | Version | Date       | Download                                                                              |
-| ------------------------------------- | ------- | ---------- | ------------------------------------------------------------------------------------- |
-| Text compiler, `text.cmp`             | 2.0     | 2004-08-28 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddbdtc.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddbdtc_src.rar) |
-| Dialog compiler, `dialogtxt.dat`      | 1.2     | 2005-01-19 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddbddc.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddbddc_src.rar) |
-| Font editor, ML `*.fnt`               | 1.2     | 2005-01-19 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddbdfe.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddbdfe_src.rar) |
-| Translation tool, `mono.cmp` and more | 5.5     | 2005-01-19 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddtt.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddtt_src.rar)     |
-| Archiver, `*.cmp`                     | 1.0     | 2005-08    | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddcmpa.rar)                                              |
-| Music extractor                       | 3.0     | 2005-08-30 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddme.rar)                                                |
-| Raster fonts, Russian and English     | 1.0.2   | 2005-01-19 | [fonts](https://files.artembutusov.com/sormy.nm.ru/files/ddrf.rar)                                                  |
+| Tool                                  | Version | Date       | Download                                                                              | New era                            |
+| ------------------------------------- | ------- | ---------- | ------------------------------------------------------------------------------------- | ---------------------------------- |
+| Text compiler, `text.cmp`             | 2.0     | 2004-08-28 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddbdtc.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddbdtc_src.rar) |                                    |
+| Dialog compiler, `dialogtxt.dat`      | 1.2     | 2005-01-19 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddbddc.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddbddc_src.rar) |                                    |
+| Font editor, ML `*.fnt`               | 1.2     | 2005-01-19 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddbdfe.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddbdfe_src.rar) |                                    |
+| Translation tool, `mono.cmp` and more | 5.5     | 2005-01-19 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddtt.rar), [source](https://files.artembutusov.com/sormy.nm.ru/files/ddtt_src.rar)     | [ddtt](https://github.com/sormy/ddtt) |
+| Archiver, `*.cmp`                     | 1.0     | 2005-08    | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddcmpa.rar)                                              | [ddcmpa](https://github.com/sormy/ddcmpa) |
+| Music extractor                       | 3.0     | 2005-08-30 | [program](https://files.artembutusov.com/sormy.nm.ru/files/ddme.rar)                                                |                                    |
+| Raster fonts, Russian and English     | 1.0.2   | 2005-01-19 | [fonts](https://files.artembutusov.com/sormy.nm.ru/files/ddrf.rar)                                                  |                                    |
 
-- The translation tool also covers `itemgen.cmp` and `treasure.cmp`.
+- The translation tool also covers `itemgen.cmp` and `treasure.cmp`; it guesses which bytes are
+  text, so check the output.
 - The archiver unpacks and rebuilds `sound.cmp`, `voice.cmp`, `global.cmp` and the like; some
   `.cmp` files are not archives.
 - The music extractor keeps the original file names since version 3.0.
 - The raster fonts add Cyrillic to the game; the translation already includes them.
+
+The new-era programs were written two decades after the originals; they run on any system with
+Python 3 and need no libraries beyond it. [ddtt](https://github.com/sormy/ddtt) extracts the text
+to UTF-8 files and builds them back, with `--charset cp1251` for the Russian text.
+[ddcmpa](https://github.com/sormy/ddcmpa) lists, unpacks and rebuilds the archives and can recover
+their encryption key; it needs Python 3.9 or newer, and the original tool's source code is lost.
 
 Two TrueType fonts, used by both Divinity games:
 
