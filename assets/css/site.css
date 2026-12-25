@@ -144,6 +144,7 @@ footer a:hover {
   text-transform: uppercase;
 }
 
+#motion,
 #theme,
 .sponsor {
   display: grid;
@@ -160,14 +161,23 @@ footer a:hover {
   cursor: pointer;
 }
 
+#motion:hover,
 #theme:hover,
 .sponsor:hover {
   border-color: var(--accent);
   color: var(--accent);
 }
 
+#motion svg,
 .sponsor svg {
   width: 1.15rem;
+}
+
+:root:not([data-motion]) #motion .star,
+:root:not([data-motion="on"]) #motion .twinkles,
+:root:not([data-motion="off"]) #motion .slash,
+[data-motion] #motion .half-star {
+  display: none;
 }
 
 .sponsor:hover svg {
@@ -775,15 +785,33 @@ hr {
   }
 }
 
+/* Calm: the system's reduced motion while nothing is forced, or the header's choice. */
 @media (prefers-reduced-motion: reduce) {
-  .glow,
-  .mark,
-  .sky::before,
-  .sky::after,
-  .sky i {
+  :root:not([data-motion]) .glow,
+  :root:not([data-motion]) .mark,
+  :root:not([data-motion]) .sky::before,
+  :root:not([data-motion]) .sky::after,
+  :root:not([data-motion]) .sky i {
     animation: none;
     transition: none;
   }
+
+  :root:not([data-motion]) .season {
+    display: none;
+  }
+}
+
+[data-motion="off"] .glow,
+[data-motion="off"] .mark,
+[data-motion="off"] .sky::before,
+[data-motion="off"] .sky::after,
+[data-motion="off"] .sky i {
+  animation: none;
+  transition: none;
+}
+
+[data-motion="off"] .season {
+  display: none;
 }
 
 details {

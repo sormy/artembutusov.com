@@ -11,6 +11,8 @@
       try {
         const theme = localStorage.getItem("theme");
         if (theme) document.documentElement.dataset.theme = theme;
+        const motion = localStorage.getItem("motion");
+        if (motion) document.documentElement.dataset.motion = motion;
       } catch {}
     </script>
     {{ $dark := printf "%s\n%s" (resources.Get "css/dark.css").Content (resources.Get "css/chroma-dark.css").Content }}
@@ -42,6 +44,21 @@
             </svg>
           </a>
         {{ end }}
+        <button id="motion" type="button" aria-label="Animations">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <mask id="slash-gap" stroke="none">
+              <path fill="#fff" d="M0 0h24v24H0z" />
+              <path class="slash" stroke="#000" stroke-width="6" d="M1 2l20 20" />
+            </mask>
+            <path class="star" mask="url(#slash-gap)" d="M11 4c1 5.5 2.5 7 8 8-5.5 1-7 2.5-8 8-1-5.5-2.5-7-8-8 5.5-1 7-2.5 8-8Z" />
+            <g class="half-star" stroke-width="1.5">
+              <path d="M12 2c1.5 6.5 3.5 8.5 10 10-6.5 1.5-8.5 3.5-10 10-1.5-6.5-3.5-8.5-10-10 6.5-1.5 8.5-3.5 10-10Z" />
+              <path fill="currentColor" d="M12 2v20c-1.5-6.5-3.5-8.5-10-10 6.5-1.5 8.5-3.5 10-10Z" />
+            </g>
+            <path class="twinkles" d="M19 2.5v4M17 4.5h4M19 17.5v4M17 19.5h4" />
+            <path class="slash" d="M2.5 3.5l17 17" />
+          </svg>
+        </button>
         <button id="theme" type="button" aria-label="Color theme"></button>
       </nav>
     </header>
@@ -50,7 +67,7 @@
       <span>© {{ now.Year }} {{ site.Title }}</span>
       <nav><a href="/feed/">RSS</a><a href="{{ site.Params.github }}" rel="me">GitHub</a></nav>
     </footer>
-    {{ range slice "js/theme.js" "js/season.js" }}
+    {{ range slice "js/theme.js" "js/motion.js" "js/season.js" }}
       {{ $js := resources.Get . | minify | fingerprint }}
       <script type="module" src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
     {{ end }}

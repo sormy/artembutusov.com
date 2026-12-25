@@ -23,9 +23,11 @@ A static site: `hugo --minify` writes plain files, and GitHub Pages serves them.
 | Old addresses | Hugo `aliases`, so links from the WordPress days still land on the right page       |
 
 No theme and no JavaScript framework: the layouts are in `layouts/`, the styles in one file,
-`assets/css/site.css`, and two small scripts in `assets/js/`.
+`assets/css/site.css`, and three small scripts in `assets/js/`.
 
 - **Light and dark**: follows the system, or the ◐ button in the corner (`theme.js`).
+- **Motion**: follows the system's reduced-motion setting, or the sparkle button beside ◐
+  (`motion.js`).
 - **Seasons**: snow in winter, petals in spring, bats at Halloween and a few more, picked by the
   visitor's date (`season.js`). Preview any of them with `?season=<name>`: `newyear`, `christmas`,
   `winter`, `valentine`, `spring`, `autumn`, `halloween`.

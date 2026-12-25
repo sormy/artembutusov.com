@@ -108,5 +108,5 @@ function scatter(season) {
 const season = current();
 if (season) {
   document.documentElement.dataset.season = season.name;
-  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) scatter(season);
+  scatter(season);
 }
