@@ -6,6 +6,16 @@
   --accent: #7b3fa0;
   --rule: #e7e3ee;
   --code: #f2eff7;
+  --keyword: #cf222e;
+  --function: #6639ba;
+  --variable: #953800;
+  --string: #0a3069;
+  --constant: #0550ae;
+  --tag: #116329;
+  --added: #116329;
+  --added-back: #dafbe1;
+  --removed: #82071e;
+  --removed-back: #ffebe9;
   --glow-mix: 14%;
   --night: 0;
   --serif: "Iowan Old Style", Charter, "Palatino Linotype", Georgia, serif;
@@ -397,6 +407,57 @@ pre {
   border-radius: 6px;
   background: var(--code);
   line-height: 1.55;
+}
+
+/* Code colors: Chroma's token classes by role; anything unlisted keeps the text color. */
+
+.chroma .line {
+  display: flex;
+}
+
+.chroma :is(.k, .kd, .kn, .kp, .kr, .kt, .ow) {
+  color: var(--keyword);
+}
+
+.chroma :is(.nf, .fm, .nb, .bp, .nd) {
+  color: var(--function);
+}
+
+.chroma :is(.nv, .vc, .vg, .vi, .vm, .nc, .ne, .nn, .ni) {
+  color: var(--variable);
+}
+
+.chroma :is(.s, .sb, .sc, .sd, .s2, .sh, .si, .sx, .s1, .l) {
+  color: var(--string);
+}
+
+.chroma :is(
+    .kc, .no, .nl, .na, .py, .sa, .dl, .se, .sr, .ss, .ld, .m, .mb, .mf, .mh,
+    .mi, .il, .mo, .o, .or, .gh, .gu
+  ) {
+  color: var(--constant);
+}
+
+.chroma .nt {
+  color: var(--tag);
+}
+
+.chroma :is(.c, .ch, .cm, .c1, .cs, .cp, .cpf, .go, .gp) {
+  color: var(--muted);
+}
+
+.chroma :is(.c, .ch, .cm, .c1, .cs) {
+  font-style: italic;
+}
+
+.chroma .gi {
+  background: var(--added-back);
+  color: var(--added);
+}
+
+.chroma .gd {
+  background: var(--removed-back);
+  color: var(--removed);
 }
 
 blockquote {

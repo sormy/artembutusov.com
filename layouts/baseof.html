@@ -15,10 +15,9 @@
         if (motion) document.documentElement.dataset.motion = motion;
       } catch {}
     </script>
-    {{ $dark := printf "%s\n%s" (resources.Get "css/dark.css").Content (resources.Get "css/chroma-dark.css").Content }}
+    {{ $dark := (resources.Get "css/dark.css").Content }}
     {{ $css := slice
       (resources.Get "css/site.css").Content
-      (resources.Get "css/chroma-light.css").Content
       (printf "@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) { %s } }" $dark)
       (printf ":root[data-theme=dark] { %s }" $dark)
     }}
